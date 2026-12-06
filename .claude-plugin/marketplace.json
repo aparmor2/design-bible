@@ -1,0 +1,11 @@
+{
+  "name": "design-bible",
+  "owner": { "name": "aparmor2" },
+  "plugins": [
+    {
+      "name": "design-bible",
+      "source": "./",
+      "description": "Design rules for web, social posts, stories, flyers and short videos that don't look made by AI."
+    }
+  ]
+}

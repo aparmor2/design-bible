@@ -23,7 +23,7 @@ The brand file is yours: copy it into your project, fill it in, and the bible ob
 **Claude Code (plugin):**
 
 ```
-/plugin marketplace add <github-user>/design-bible
+/plugin marketplace add aparmor2/design-bible
 /plugin install design-bible@design-bible
 ```
 

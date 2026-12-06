@@ -31,7 +31,8 @@ The brand file is yours: copy it into your project, fill it in, and the bible ob
 
 **claude.ai / Claude desktop:** download `design-bible-skill.zip` from the
 [latest release](https://github.com/aparmor2/design-bible/releases/latest) and upload it in
-Settings > Capabilities > Skills. Put your filled-in `brand.md` in the Project's knowledge.
+Customize > Skills > + > Create skill > Upload a skill (older menus: Settings > Capabilities > Skills).
+"Create and edit files" (code execution) must be on. Put your filled-in `brand.md` in the Project's knowledge.
 
 ## Use
 
